@@ -1,0 +1,227 @@
+
+#body {
+  text-align: center;
+  background-image: linear-gradient(to bottom, red, orange, yellow, orange, red);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.profile {
+  border: 2px solid black;
+  box-shadow: 2px 2px 2px white;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#heading {
+  color: whitesmoke;
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+}
+
+#btn {
+  margin-left: 800px;
+}
+
+.subHeading {
+  color: white;
+  font-size: 30px;
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: underline;
+  text-shadow: 2px 2px 2px black;
+}
+
+#profilepick {
+  width: 200px;
+  height: 300px;
+  border: 3px solid black;
+  border-radius: 50%;
+}
+
+#schoolpic {
+  width: 400px;
+  height: 300px;
+  border: 3px solid black;
+  border-radius: 20px;
+  box-shadow: 2px 2px 2px black;
+}
+
+#name {
+  color: whitesmoke;
+  font-size: 45px;
+  font-family: "Shalimar", cursive;
+  font-weight: bold;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+}
+
+#mobile {
+  font-size: 45px;
+  font-family: "Shalimar", cursive;
+  font-weight: bold;
+  font-style: normal;
+  color: blue;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 2px midnightblue;
+}
+
+.para {
+  font-size: 25px;
+  font-family: "Ojuju", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  text-align: center;
+  margin: 20px;
+  letter-spacing: 1px;
+}
+
+#hobby,
+#school {
+  border: 2px solid white;
+  box-shadow: 3px 3px 3px grey;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+.images {
+  width: 300px;
+  height: 300px;
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 2px 2px 2px white;
+  margin: 10px;
+}
+
+.footer {
+  bottom: 0;
+  width: 100%;
+  background-color: yellow;
+  position: fixed;
+  left: 0;
+  line-height: 2;
+}
+
+#ftr {
+  color: green;
+  letter-spacing: 2px;
+  font-size: 25px;
+  font-family: "Shalimar", cursive;
+  font-weight: bold;
+  font-style: normal;
+  text-shadow: 2px 2px 2px orange;
+}
+
+#gallery div {
+  display: inline-flex;
+}
+
+/* Button styles */
+.btn-lg {
+  padding: 0.75rem 1.25rem;
+  font-size: 1.25rem;
+  border-radius: 0.3rem;
+  margin-top: 20px;
+}
+
+/* Modal content styles */
+.modal-content {
+  background: #fff;
+  border-radius: 0.3rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  background: linear-gradient(to right, hsl(59, 85%, 43%) 0%, #25adfc 100%);
+  color: white;
+}
+
+.modal-title {
+  color: #fff;
+}
+
+.modal-body {
+  padding: 20px;
+  font-size: 16px;
+}
+
+.modal-footer {
+  border-top: 2px solid #dee2e6;
+}
+
+/* Customizing the close button */
+.close {
+  color: white;
+  text-shadow: none;
+  opacity: 1;
+}
+
+/* Enhancing modal sizes */
+.modal-lg {
+  max-width: 800px;
+}
+
+.modal-sm {
+  max-width: 300px;
+}
+
+.carousel {
+  box-shadow: 0 4px 15px rgba(173, 216, 230, 0.5);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.carousel-item img {
+  justify-content: center;
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.carousel-item img:hover {
+  transform: scale(1.05);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(41, 167, 98, 0.5);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  opacity: 0.7;
+  transition: opacitiy 0.3s ease;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  opacity: 1;
+}
+
+.carousel-indicators {
+  background-color: rgba(41, 167, 98, 0.5);
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  transition: background-color 0.3s ease;
+  bottom: -3%;
+}
+
+.carousel-indicators button {
+  background-color: rgba(223, 36, 36, 0.9);
+}
+
+.carousel-indicators button:hover {
+  background-color: rgb(255, 182, 45);
+}
+
+.carousel-indicators .active {
+  background-color: rgb(69, 199, 112);
+}

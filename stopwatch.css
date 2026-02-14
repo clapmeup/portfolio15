@@ -1,0 +1,83 @@
+body{
+    background: linear-gradient(to right, black, lightgray);
+    font-family: "Shalimar", cursive;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+h1 {
+text-transform: uppercase;
+font-weight: bold;
+font-size: 150px;
+font-family: "Shalimar", cursive;
+text-align: center;
+color: transparent;
+background-image: linear-gradient(45deg, #ff0000, #ffa600, yellow, rgb(74, 255, 3));
+background-size: 400% 400%;
+-webkit-background-clip: text;
+animation: gradientAnimation 3s ease infinite;
+}
+@keyframes gradientAnimation {
+0% {background-position: 0% 50%;}
+50% {background-position: 100% 50%;}
+100% {background-position: 0% 50%;}
+}
+#MyClockDisplay {
+  transition: transform 0.5s ease-out;  
+  letter-spacing: 7px;  
+  font-size: 60px;  
+  text-align: center;  
+  padding: 10px;  
+  color: #17D4FE;  
+  font-family: Orbitron, sans-serif;  
+  border: 2px dashed yellow;  
+  border-radius: 20px;  
+  width: 45%;  
+  margin: auto;  
+  background-image: linear-gradient(-225deg, #231557 0%, #44107a 29%, #ff1361 67%, #fff800 100%);  
+  background-size: 200% auto;  
+  -webkit-background-clip: text;  
+  -webkit-text-fill-color: transparent;  
+  animation: textclip 4s linear infinite;  
+}
+@media (max-width: 576px) {
+  h1 {
+      font-size: 40px;  
+  }
+
+  #MyClockDisplay {
+      font-size: 40px;  
+      width: 80%;  
+      padding: 5px;  
+  }
+  #buttonContainer button {
+      font-size: 16px;  
+      padding: 10px 20px;  
+  }
+}
+#buttonContainer button {
+  font-size: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s, transform 0.2s ease;
+}
+#buttonContainer button:hover {
+  transform: translateY(-3px);
+  background-color: rgba(0, 0, 0, 0.1);
+}
+#buttonContainer button:focus {
+  outline: none;
+}
+.btn-outline-danger {
+  border-color: #dc3545;  
+  color: #dc3545;  
+}
+.btn-outline-danger:hover {
+  background-color: #dc3545;  
+  color: white;  
+}
